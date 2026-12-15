@@ -1,0 +1,1 @@
+A Student based attendance system where persons are marked present using the qrcode feature. this software helps facilitate easy cumulative record or assessment as excel sheet. the admin is the lecturer who propagates the attendance session
